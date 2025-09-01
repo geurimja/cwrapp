@@ -1,0 +1,61 @@
+        .navbar {
+            padding: 0!important;
+            --bs-navbar-brand-font-size: 1.10rem!important;
+        }
+        .navbar-toggle {
+          padding: 0.4rem 0.5rem;
+          background-color: transparent;
+          background-image: none;
+          border: 0.0625rem solid transparent;
+          border-radius: 0.25rem;
+        }
+        .navbar-toggle:focus {
+          outline: 0;
+        }
+        .navbar-toggle .menu-hamburger {
+          display: block;
+          width: 1.25rem;
+          height: 0.125rem;
+          border-radius: 0.0625rem;
+        }
+        .navbar-toggle .menu-hamburger + .menu-hamburger {
+          margin-top: 0.25rem;
+        }
+        @media (min-width: 992px) {
+          .navbar-toggle {
+            display: none;
+          }
+        }
+        
+        .navbar-dark .navbar-toggle {
+            border-color: #343a40;
+        }
+        .navbar-dark .navbar-toggle:hover,
+        .navbar-dark .navbar-toggle:focus {
+            background-color: #343a40;
+        }
+        
+        .navbar-dark .navbar-toggle .menu-hamburger {
+            background-color: #fff;
+        }
+        .container-xl {
+        	max-width: 1140px!important;
+        }
+        
+        /* spinner.css */
+.forced-spin {
+  animation: force-spinner 2s infinite linear !important;
+}
+
+@keyframes force-spinner {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+tr > td {
+	vertical-align: middle!important;
+}
